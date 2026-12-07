@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Колесо мира — форма участника</title>
+<style>
+body{font-family:-apple-system,Arial,sans-serif;background:#f7f5f0;color:#333;margin:0;padding:16px}
+.wrap{max-width:640px;margin:0 auto}
+h1{font-size:24px;margin:8px 0 2px}
+.sub{color:#777;font-size:14px;margin-bottom:16px}
+.card{background:#fff;border-radius:12px;padding:16px;margin:14px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h2{font-size:18px;margin:0 0 10px}
+.hint{font-size:13px;color:#777;margin:4px 0 8px}
+.srow{display:flex;align-items:center;gap:10px;margin:6px 0}
+.srow label{flex:0 0 130px;font-size:14px}
+.srow input{flex:1}
+.val{width:26px;text-align:right;font-weight:bold}
+.qa{margin:12px 0}
+.qa textarea{width:100%;box-sizing:border-box;border:1px solid #ccc;border-radius:8px;padding:8px;font-size:15px;font-family:inherit}
+input[type=text],select{width:100%;box-sizing:border-box;padding:10px;border:1px solid #ccc;border-radius:8px;font-size:15px;margin-top:4px}
+.frow{display:flex;gap:10px}
+.frow>div{flex:1}
+.btn{display:inline-block;background:#4a7c59;color:#fff;border:none;border-radius:10px;padding:12px 22px;font-size:16px;margin:6px 8px 0 0}
+.btn.sec{background:#8a8a8a}
+#outwrap{display:none;margin-top:12px}
+#out{white-space:pre-wrap;background:#f2efe9;border:1px solid #ddd;border-radius:8px;padding:12px;font-size:13px;font-family:Menlo,monospace}
+.noscript{background:#fff3cd;border:1px solid #e6c95c;border-radius:8px;padding:10px;font-size:13px;margin:10px 0}
+.foot{color:#999;font-size:12px;text-align:center;margin:18px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Колесо мира</h1>
+<div class="sub">Форма участника марафона «Осознанность» · Анна Байдо — врач, клинический психолог, EMDR-терапевт</div>
+
+<div class="card frow">
+  <div><label>Ваше имя</label><input type="text" id="fname" placeholder="Имя"></div>
+  <div><label>Месяц анализа</label><select id="fmonth"><option value="">— выберите —</option><option>январь</option><option>февраль</option><option>март</option><option>апрель</option><option>май</option><option>июнь</option><option>июль</option><option>август</option><option>сентябрь</option><option>октябрь</option><option>ноябрь</option><option>декабрь</option></select></div>
+</div>
+
+<noscript><div class="noscript"><b>Кнопки и раскраска колеса работают только в браузере.</b> Если вы открыли файл во встроенном просмотре — сохраните его в «Файлы» и откройте через Safari (кнопка «Поделиться» → Safari). Пока скрипты отключены, колёса-шаблоны ниже всё равно видны — можно заполнять форму и отправить её скриншотом.</div></noscript>
+
+<div class="card">
+<h2>1. Мой внутренний мир</h2>
+<div class="hint">Оцените каждое направление по шкале от 1 до 10 — насколько наполненной была эта сфера в прошедшем месяце. Колесо раскрасится автоматически.</div>
+<div class="srow"><label>Моё тело</label><input type="range" min="1" max="10" value="5" data-wheel="wheel1" data-idx="0"><span class="val">5</span></div>
+<div class="srow"><label>Мой ум</label><input type="range" min="1" max="10" value="5" data-wheel="wheel1" data-idx="1"><span class="val">5</span></div>
+<div class="srow"><label>Мой дух</label><input type="range" min="1" max="10" value="5" data-wheel="wheel1" data-idx="2"><span class="val">5</span></div>
+<div class="srow"><label>Мои эмоции</label><input type="range" min="1" max="10" value="5" data-wheel="wheel1" data-idx="3"><span class="val">5</span></div>
+<div class="srow"><label>Мои проявления</label><input type="range" min="1" max="10" value="5" data-wheel="wheel1" data-idx="4"><span class="val">5</span></div>
+<svg id="wheel1" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:560px;display:block;margin:0 auto;">
+<circle cx="270" cy="255" r="196" fill="#ffffff" stroke="none"/>
+<circle cx="270" cy="255" r="19.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="255" r="38.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="255" r="57.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="255" r="76.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="255" r="95.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="255" r="114.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="255" r="133.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="255" r="152.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="255" r="171.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="255" r="190.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<g class="fills">
+<path class="fill" data-idx="0" data-wheel="wheel1" fill="#9ec9a2" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="1" data-wheel="wheel1" fill="#8fb8de" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="2" data-wheel="wheel1" fill="#b8a7d9" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="3" data-wheel="wheel1" fill="#e8a58c" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="4" data-wheel="wheel1" fill="#d9c26a" fill-opacity="0.75" d=""/>
+</g>
+<line x1="270" y1="255" x2="270.0" y2="65.0" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="255" x2="450.7" y2="196.3" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="255" x2="381.7" y2="408.7" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="255" x2="158.3" y2="408.7" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="255" x2="89.3" y2="196.3" stroke="#222222" stroke-width="2"/>
+<circle cx="270" cy="255" r="190" fill="none" stroke="#222222" stroke-width="2.5"/>
+<circle cx="270" cy="255" r="3" fill="#222222"/>
+<text x="277.6" y="247.5" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="288.8" y="232.1" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="300.0" y="216.7" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="311.1" y="201.4" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="322.3" y="186.0" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="333.5" y="170.6" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="344.6" y="155.3" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="355.8" y="139.9" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="367.0" y="124.5" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="378.2" y="109.1" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="282.4" y="262.0" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="300.4" y="267.9" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="318.5" y="273.8" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="336.6" y="279.6" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="354.6" y="285.5" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="372.7" y="291.4" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="390.8" y="297.2" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="408.9" y="303.1" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="426.9" y="309.0" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="445.0" y="314.9" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="270.0" y="271.0" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="270.0" y="290.0" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="270.0" y="309.0" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="270.0" y="328.0" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="270.0" y="347.0" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="270.0" y="366.0" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="270.0" y="385.0" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="270.0" y="404.0" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="270.0" y="423.0" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="270.0" y="442.0" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="257.6" y="262.0" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="239.6" y="267.9" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="221.5" y="273.8" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="203.4" y="279.6" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="185.4" y="285.5" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="167.3" y="291.4" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="149.2" y="297.2" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="131.1" y="303.1" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="113.1" y="309.0" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="95.0" y="314.9" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="262.4" y="247.5" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="251.2" y="232.1" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="240.0" y="216.7" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="228.9" y="201.4" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="217.7" y="186.0" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="206.5" y="170.6" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="195.4" y="155.3" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="184.2" y="139.9" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="173.0" y="124.5" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="161.8" y="109.1" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="397.0" y="84.3" font-size="13" font-weight="bold" fill="#333333" text-anchor="start">Моё тело</text>
+<text x="475.4" y="325.7" font-size="13" font-weight="bold" fill="#333333" text-anchor="start">Мой ум</text>
+<text x="270.0" y="475.0" font-size="13" font-weight="bold" fill="#333333" text-anchor="middle">Мой дух</text>
+<text x="64.6" y="325.7" font-size="13" font-weight="bold" fill="#333333" text-anchor="end">Мои эмоции</text>
+<text x="143.0" y="84.3" font-size="13" font-weight="bold" fill="#333333" text-anchor="end">Мои проявления</text>
+</svg>
+</div>
+
+<div class="card">
+<h2>2. Мой внешний мир</h2>
+<div class="hint">Оцените каждую из восьми сфер по шкале от 1 до 10. Колесо жизни — про честный взгляд: где жизнь качается, а где стоит прочно.</div>
+<div class="srow"><label>Здоровье</label><input type="range" min="1" max="10" value="5" data-wheel="wheel2" data-idx="0"><span class="val">5</span></div>
+<div class="srow"><label>Отношения</label><input type="range" min="1" max="10" value="5" data-wheel="wheel2" data-idx="1"><span class="val">5</span></div>
+<div class="srow"><label>Окружение</label><input type="range" min="1" max="10" value="5" data-wheel="wheel2" data-idx="2"><span class="val">5</span></div>
+<div class="srow"><label>Финансы</label><input type="range" min="1" max="10" value="5" data-wheel="wheel2" data-idx="3"><span class="val">5</span></div>
+<div class="srow"><label>Отдых</label><input type="range" min="1" max="10" value="5" data-wheel="wheel2" data-idx="4"><span class="val">5</span></div>
+<div class="srow"><label>Обучение</label><input type="range" min="1" max="10" value="5" data-wheel="wheel2" data-idx="5"><span class="val">5</span></div>
+<div class="srow"><label>Призвание</label><input type="range" min="1" max="10" value="5" data-wheel="wheel2" data-idx="6"><span class="val">5</span></div>
+<div class="srow"><label>Духовность</label><input type="range" min="1" max="10" value="5" data-wheel="wheel2" data-idx="7"><span class="val">5</span></div>
+<svg id="wheel2" viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:620px;display:block;margin:0 auto;">
+<circle cx="270" cy="270" r="211" fill="#ffffff" stroke="none"/>
+<circle cx="270" cy="270" r="20.5" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="270" r="41.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="270" r="61.5" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="270" r="82.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="270" r="102.5" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="270" r="123.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="270" r="143.5" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="270" r="164.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="270" r="184.5" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="270" cy="270" r="205.0" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<g class="fills">
+<path class="fill" data-idx="0" data-wheel="wheel2" fill="#9ec9a2" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="1" data-wheel="wheel2" fill="#e8a58c" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="2" data-wheel="wheel2" fill="#8fb8de" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="3" data-wheel="wheel2" fill="#d9c26a" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="4" data-wheel="wheel2" fill="#7fc7c2" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="5" data-wheel="wheel2" fill="#b8a7d9" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="6" data-wheel="wheel2" fill="#e0b0b8" fill-opacity="0.75" d=""/>
+<path class="fill" data-idx="7" data-wheel="wheel2" fill="#a8c98f" fill-opacity="0.75" d=""/>
+</g>
+<line x1="270" y1="270" x2="270.0" y2="65.0" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="270" x2="415.0" y2="125.0" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="270" x2="475.0" y2="270.0" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="270" x2="415.0" y2="415.0" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="270" x2="270.0" y2="475.0" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="270" x2="125.0" y2="415.0" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="270" x2="65.0" y2="270.0" stroke="#222222" stroke-width="2"/>
+<line x1="270" y1="270" x2="125.0" y2="125.0" stroke="#222222" stroke-width="2"/>
+<circle cx="270" cy="270" r="205" fill="none" stroke="#222222" stroke-width="2.5"/>
+<circle cx="270" cy="270" r="3" fill="#222222"/>
+<text x="275.5" y="259.6" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="283.4" y="240.7" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="291.2" y="221.7" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="299.1" y="202.8" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="306.9" y="183.8" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="314.8" y="164.9" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="322.6" y="146.0" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="330.5" y="127.0" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="338.3" y="108.1" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="346.2" y="89.1" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="283.4" y="267.5" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="302.3" y="259.6" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="321.3" y="251.8" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="340.2" y="243.9" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="359.2" y="236.1" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="378.1" y="228.2" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="397.0" y="220.4" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="416.0" y="212.5" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="434.9" y="204.7" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="453.9" y="196.8" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="283.4" y="278.5" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="302.3" y="286.4" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="321.3" y="294.2" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="340.2" y="302.1" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="359.2" y="309.9" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="378.1" y="317.8" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="397.0" y="325.6" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="416.0" y="333.5" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="434.9" y="341.3" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="453.9" y="349.2" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="275.5" y="286.4" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="283.4" y="305.3" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="291.2" y="324.3" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="299.1" y="343.2" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="306.9" y="362.2" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="314.8" y="381.1" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="322.6" y="400.0" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="330.5" y="419.0" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="338.3" y="437.9" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="346.2" y="456.9" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="264.5" y="286.4" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="256.6" y="305.3" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="248.8" y="324.3" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="240.9" y="343.2" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="233.1" y="362.2" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="225.2" y="381.1" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="217.4" y="400.0" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="209.5" y="419.0" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="201.7" y="437.9" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="193.8" y="456.9" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="256.6" y="278.5" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="237.7" y="286.4" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="218.7" y="294.2" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="199.8" y="302.1" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="180.8" y="309.9" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="161.9" y="317.8" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="143.0" y="325.6" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="124.0" y="333.5" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="105.1" y="341.3" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="86.1" y="349.2" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="256.6" y="267.5" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="237.7" y="259.6" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="218.7" y="251.8" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="199.8" y="243.9" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="180.8" y="236.1" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="161.9" y="228.2" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="143.0" y="220.4" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="124.0" y="212.5" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="105.1" y="204.7" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="86.1" y="196.8" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="264.5" y="259.6" font-size="8.5" fill="#555555" text-anchor="middle">1</text>
+<text x="256.6" y="240.7" font-size="8.5" fill="#555555" text-anchor="middle">2</text>
+<text x="248.8" y="221.7" font-size="8.5" fill="#555555" text-anchor="middle">3</text>
+<text x="240.9" y="202.8" font-size="8.5" fill="#555555" text-anchor="middle">4</text>
+<text x="233.1" y="183.8" font-size="8.5" fill="#555555" text-anchor="middle">5</text>
+<text x="225.2" y="164.9" font-size="8.5" fill="#555555" text-anchor="middle">6</text>
+<text x="217.4" y="146.0" font-size="8.5" fill="#555555" text-anchor="middle">7</text>
+<text x="209.5" y="127.0" font-size="8.5" fill="#555555" text-anchor="middle">8</text>
+<text x="201.7" y="108.1" font-size="8.5" fill="#555555" text-anchor="middle">9</text>
+<text x="193.8" y="89.1" font-size="8.5" fill="#555555" text-anchor="middle">10</text>
+<text x="358.4" y="60.6" font-size="13" font-weight="bold" fill="#333333" text-anchor="start">Здоровье</text>
+<text x="483.4" y="185.6" font-size="13" font-weight="bold" fill="#333333" text-anchor="start">Отношения</text>
+<text x="483.4" y="362.4" font-size="13" font-weight="bold" fill="#333333" text-anchor="start">Окружение</text>
+<text x="358.4" y="487.4" font-size="13" font-weight="bold" fill="#333333" text-anchor="start">Финансы</text>
+<text x="181.6" y="487.4" font-size="13" font-weight="bold" fill="#333333" text-anchor="end">Отдых</text>
+<text x="56.6" y="362.4" font-size="13" font-weight="bold" fill="#333333" text-anchor="end">Обучение</text>
+<text x="56.6" y="185.6" font-size="13" font-weight="bold" fill="#333333" text-anchor="end">Призвание</text>
+<text x="181.6" y="60.6" font-size="13" font-weight="bold" fill="#333333" text-anchor="end">Духовность</text>
+</svg>
+</div>
+
+<div class="card">
+<h2>3. Пять направлений анализа месяца</h2>
+<div class="qa"><label><b>Моё тело</b> — здоровье, питание, сон, движение</label><div class="hint">Что тело говорило мне в этом месяце? Что я меняю в заботе о нём?</div><textarea rows="3"></textarea></div>
+<div class="qa"><label><b>Мой ум</b> — мысли, идеи, проекты, обучение</label><div class="hint">О чём я думал(а) больше всего? Что двигалось в моих проектах?</div><textarea rows="3"></textarea></div>
+<div class="qa"><label><b>Мой дух</b> — внутренняя работа, практики, тишина</label><div class="hint">Сколько времени было для души? Что питало меня изнутри?</div><textarea rows="3"></textarea></div>
+<div class="qa"><label><b>Мои эмоции</b> — переживания месяца</label><div class="hint">Какие эмоции были главными? Как я обошёлся(ась) с ними?</div><textarea rows="3"></textarea></div>
+<div class="qa"><label><b>Мои проявления</b> — достижения, отношения, служение</label><div class="hint">Что я создал(а)? Где я проявил(а) себя?</div><textarea rows="3"></textarea></div>
+</div>
+
+<div class="card">
+<h2>4. Финальные строки месяца</h2>
+<div class="qa"><label><b>За что я себя хвалю</b></label><textarea rows="3" data-group="final"></textarea></div>
+<div class="qa"><label><b>Что можно было иначе</b></label><textarea rows="3" data-group="final"></textarea></div>
+<div class="qa"><label><b>Осознание месяца</b></label><textarea rows="3" data-group="final"></textarea></div>
+</div>
+
+<button class="btn" type="button" id="btnReport">Собрать отчёт</button>
+<button class="btn sec" type="button" id="btnCopy">Копировать отчёт</button>
+<div id="outwrap"><div id="out"></div></div>
+
+<div class="foot">Один день — один месяц. Источники памяти: фото телефона, ежедневник, соцсети.<br>Марафон «Осознанность» · Анна Байдо — врач, клинический психолог, EMDR-терапевт</div>
+</div>
+<script>
+(function(){
+"use strict";
+var D = {
+  wheel1: [["M 270 255 L 270.0 236.0 A 19.0 19.0 0 0 1 288.1 249.1 Z", "M 270 255 L 270.0 217.0 A 38.0 38.0 0 0 1 306.1 243.3 Z", "M 270 255 L 270.0 198.0 A 57.0 57.0 0 0 1 324.2 237.4 Z", "M 270 255 L 270.0 179.0 A 76.0 76.0 0 0 1 342.3 231.5 Z", "M 270 255 L 270.0 160.0 A 95.0 95.0 0 0 1 360.4 225.6 Z", "M 270 255 L 270.0 141.0 A 114.0 114.0 0 0 1 378.4 219.8 Z", "M 270 255 L 270.0 122.0 A 133.0 133.0 0 0 1 396.5 213.9 Z", "M 270 255 L 270.0 103.0 A 152.0 152.0 0 0 1 414.6 208.0 Z", "M 270 255 L 270.0 84.0 A 171.0 171.0 0 0 1 432.6 202.2 Z", "M 270 255 L 270.0 65.0 A 190.0 190.0 0 0 1 450.7 196.3 Z"], ["M 270 255 L 288.1 249.1 A 19.0 19.0 0 0 1 281.2 270.4 Z", "M 270 255 L 306.1 243.3 A 38.0 38.0 0 0 1 292.3 285.7 Z", "M 270 255 L 324.2 237.4 A 57.0 57.0 0 0 1 303.5 301.1 Z", "M 270 255 L 342.3 231.5 A 76.0 76.0 0 0 1 314.7 316.5 Z", "M 270 255 L 360.4 225.6 A 95.0 95.0 0 0 1 325.8 331.9 Z", "M 270 255 L 378.4 219.8 A 114.0 114.0 0 0 1 337.0 347.2 Z", "M 270 255 L 396.5 213.9 A 133.0 133.0 0 0 1 348.2 362.6 Z", "M 270 255 L 414.6 208.0 A 152.0 152.0 0 0 1 359.3 378.0 Z", "M 270 255 L 432.6 202.2 A 171.0 171.0 0 0 1 370.5 393.3 Z", "M 270 255 L 450.7 196.3 A 190.0 190.0 0 0 1 381.7 408.7 Z"], ["M 270 255 L 281.2 270.4 A 19.0 19.0 0 0 1 258.8 270.4 Z", "M 270 255 L 292.3 285.7 A 38.0 38.0 0 0 1 247.7 285.7 Z", "M 270 255 L 303.5 301.1 A 57.0 57.0 0 0 1 236.5 301.1 Z", "M 270 255 L 314.7 316.5 A 76.0 76.0 0 0 1 225.3 316.5 Z", "M 270 255 L 325.8 331.9 A 95.0 95.0 0 0 1 214.2 331.9 Z", "M 270 255 L 337.0 347.2 A 114.0 114.0 0 0 1 203.0 347.2 Z", "M 270 255 L 348.2 362.6 A 133.0 133.0 0 0 1 191.8 362.6 Z", "M 270 255 L 359.3 378.0 A 152.0 152.0 0 0 1 180.7 378.0 Z", "M 270 255 L 370.5 393.3 A 171.0 171.0 0 0 1 169.5 393.3 Z", "M 270 255 L 381.7 408.7 A 190.0 190.0 0 0 1 158.3 408.7 Z"], ["M 270 255 L 258.8 270.4 A 19.0 19.0 0 0 1 251.9 249.1 Z", "M 270 255 L 247.7 285.7 A 38.0 38.0 0 0 1 233.9 243.3 Z", "M 270 255 L 236.5 301.1 A 57.0 57.0 0 0 1 215.8 237.4 Z", "M 270 255 L 225.3 316.5 A 76.0 76.0 0 0 1 197.7 231.5 Z", "M 270 255 L 214.2 331.9 A 95.0 95.0 0 0 1 179.6 225.6 Z", "M 270 255 L 203.0 347.2 A 114.0 114.0 0 0 1 161.6 219.8 Z", "M 270 255 L 191.8 362.6 A 133.0 133.0 0 0 1 143.5 213.9 Z", "M 270 255 L 180.7 378.0 A 152.0 152.0 0 0 1 125.4 208.0 Z", "M 270 255 L 169.5 393.3 A 171.0 171.0 0 0 1 107.4 202.2 Z", "M 270 255 L 158.3 408.7 A 190.0 190.0 0 0 1 89.3 196.3 Z"], ["M 270 255 L 251.9 249.1 A 19.0 19.0 0 0 1 270.0 236.0 Z", "M 270 255 L 233.9 243.3 A 38.0 38.0 0 0 1 270.0 217.0 Z", "M 270 255 L 215.8 237.4 A 57.0 57.0 0 0 1 270.0 198.0 Z", "M 270 255 L 197.7 231.5 A 76.0 76.0 0 0 1 270.0 179.0 Z", "M 270 255 L 179.6 225.6 A 95.0 95.0 0 0 1 270.0 160.0 Z", "M 270 255 L 161.6 219.8 A 114.0 114.0 0 0 1 270.0 141.0 Z", "M 270 255 L 143.5 213.9 A 133.0 133.0 0 0 1 270.0 122.0 Z", "M 270 255 L 125.4 208.0 A 152.0 152.0 0 0 1 270.0 103.0 Z", "M 270 255 L 107.4 202.2 A 171.0 171.0 0 0 1 270.0 84.0 Z", "M 270 255 L 89.3 196.3 A 190.0 190.0 0 0 1 270.0 65.0 Z"]],
+  wheel2: [["M 270 270 L 270.0 249.5 A 20.5 20.5 0 0 1 284.5 255.5 Z", "M 270 270 L 270.0 229.0 A 41.0 41.0 0 0 1 299.0 241.0 Z", "M 270 270 L 270.0 208.5 A 61.5 61.5 0 0 1 313.5 226.5 Z", "M 270 270 L 270.0 188.0 A 82.0 82.0 0 0 1 328.0 212.0 Z", "M 270 270 L 270.0 167.5 A 102.5 102.5 0 0 1 342.5 197.5 Z", "M 270 270 L 270.0 147.0 A 123.0 123.0 0 0 1 357.0 183.0 Z", "M 270 270 L 270.0 126.5 A 143.5 143.5 0 0 1 371.5 168.5 Z", "M 270 270 L 270.0 106.0 A 164.0 164.0 0 0 1 386.0 154.0 Z", "M 270 270 L 270.0 85.5 A 184.5 184.5 0 0 1 400.5 139.5 Z", "M 270 270 L 270.0 65.0 A 205.0 205.0 0 0 1 415.0 125.0 Z"], ["M 270 270 L 284.5 255.5 A 20.5 20.5 0 0 1 290.5 270.0 Z", "M 270 270 L 299.0 241.0 A 41.0 41.0 0 0 1 311.0 270.0 Z", "M 270 270 L 313.5 226.5 A 61.5 61.5 0 0 1 331.5 270.0 Z", "M 270 270 L 328.0 212.0 A 82.0 82.0 0 0 1 352.0 270.0 Z", "M 270 270 L 342.5 197.5 A 102.5 102.5 0 0 1 372.5 270.0 Z", "M 270 270 L 357.0 183.0 A 123.0 123.0 0 0 1 393.0 270.0 Z", "M 270 270 L 371.5 168.5 A 143.5 143.5 0 0 1 413.5 270.0 Z", "M 270 270 L 386.0 154.0 A 164.0 164.0 0 0 1 434.0 270.0 Z", "M 270 270 L 400.5 139.5 A 184.5 184.5 0 0 1 454.5 270.0 Z", "M 270 270 L 415.0 125.0 A 205.0 205.0 0 0 1 475.0 270.0 Z"], ["M 270 270 L 290.5 270.0 A 20.5 20.5 0 0 1 284.5 284.5 Z", "M 270 270 L 311.0 270.0 A 41.0 41.0 0 0 1 299.0 299.0 Z", "M 270 270 L 331.5 270.0 A 61.5 61.5 0 0 1 313.5 313.5 Z", "M 270 270 L 352.0 270.0 A 82.0 82.0 0 0 1 328.0 328.0 Z", "M 270 270 L 372.5 270.0 A 102.5 102.5 0 0 1 342.5 342.5 Z", "M 270 270 L 393.0 270.0 A 123.0 123.0 0 0 1 357.0 357.0 Z", "M 270 270 L 413.5 270.0 A 143.5 143.5 0 0 1 371.5 371.5 Z", "M 270 270 L 434.0 270.0 A 164.0 164.0 0 0 1 386.0 386.0 Z", "M 270 270 L 454.5 270.0 A 184.5 184.5 0 0 1 400.5 400.5 Z", "M 270 270 L 475.0 270.0 A 205.0 205.0 0 0 1 415.0 415.0 Z"], ["M 270 270 L 284.5 284.5 A 20.5 20.5 0 0 1 270.0 290.5 Z", "M 270 270 L 299.0 299.0 A 41.0 41.0 0 0 1 270.0 311.0 Z", "M 270 270 L 313.5 313.5 A 61.5 61.5 0 0 1 270.0 331.5 Z", "M 270 270 L 328.0 328.0 A 82.0 82.0 0 0 1 270.0 352.0 Z", "M 270 270 L 342.5 342.5 A 102.5 102.5 0 0 1 270.0 372.5 Z", "M 270 270 L 357.0 357.0 A 123.0 123.0 0 0 1 270.0 393.0 Z", "M 270 270 L 371.5 371.5 A 143.5 143.5 0 0 1 270.0 413.5 Z", "M 270 270 L 386.0 386.0 A 164.0 164.0 0 0 1 270.0 434.0 Z", "M 270 270 L 400.5 400.5 A 184.5 184.5 0 0 1 270.0 454.5 Z", "M 270 270 L 415.0 415.0 A 205.0 205.0 0 0 1 270.0 475.0 Z"], ["M 270 270 L 270.0 290.5 A 20.5 20.5 0 0 1 255.5 284.5 Z", "M 270 270 L 270.0 311.0 A 41.0 41.0 0 0 1 241.0 299.0 Z", "M 270 270 L 270.0 331.5 A 61.5 61.5 0 0 1 226.5 313.5 Z", "M 270 270 L 270.0 352.0 A 82.0 82.0 0 0 1 212.0 328.0 Z", "M 270 270 L 270.0 372.5 A 102.5 102.5 0 0 1 197.5 342.5 Z", "M 270 270 L 270.0 393.0 A 123.0 123.0 0 0 1 183.0 357.0 Z", "M 270 270 L 270.0 413.5 A 143.5 143.5 0 0 1 168.5 371.5 Z", "M 270 270 L 270.0 434.0 A 164.0 164.0 0 0 1 154.0 386.0 Z", "M 270 270 L 270.0 454.5 A 184.5 184.5 0 0 1 139.5 400.5 Z", "M 270 270 L 270.0 475.0 A 205.0 205.0 0 0 1 125.0 415.0 Z"], ["M 270 270 L 255.5 284.5 A 20.5 20.5 0 0 1 249.5 270.0 Z", "M 270 270 L 241.0 299.0 A 41.0 41.0 0 0 1 229.0 270.0 Z", "M 270 270 L 226.5 313.5 A 61.5 61.5 0 0 1 208.5 270.0 Z", "M 270 270 L 212.0 328.0 A 82.0 82.0 0 0 1 188.0 270.0 Z", "M 270 270 L 197.5 342.5 A 102.5 102.5 0 0 1 167.5 270.0 Z", "M 270 270 L 183.0 357.0 A 123.0 123.0 0 0 1 147.0 270.0 Z", "M 270 270 L 168.5 371.5 A 143.5 143.5 0 0 1 126.5 270.0 Z", "M 270 270 L 154.0 386.0 A 164.0 164.0 0 0 1 106.0 270.0 Z", "M 270 270 L 139.5 400.5 A 184.5 184.5 0 0 1 85.5 270.0 Z", "M 270 270 L 125.0 415.0 A 205.0 205.0 0 0 1 65.0 270.0 Z"], ["M 270 270 L 249.5 270.0 A 20.5 20.5 0 0 1 255.5 255.5 Z", "M 270 270 L 229.0 270.0 A 41.0 41.0 0 0 1 241.0 241.0 Z", "M 270 270 L 208.5 270.0 A 61.5 61.5 0 0 1 226.5 226.5 Z", "M 270 270 L 188.0 270.0 A 82.0 82.0 0 0 1 212.0 212.0 Z", "M 270 270 L 167.5 270.0 A 102.5 102.5 0 0 1 197.5 197.5 Z", "M 270 270 L 147.0 270.0 A 123.0 123.0 0 0 1 183.0 183.0 Z", "M 270 270 L 126.5 270.0 A 143.5 143.5 0 0 1 168.5 168.5 Z", "M 270 270 L 106.0 270.0 A 164.0 164.0 0 0 1 154.0 154.0 Z", "M 270 270 L 85.5 270.0 A 184.5 184.5 0 0 1 139.5 139.5 Z", "M 270 270 L 65.0 270.0 A 205.0 205.0 0 0 1 125.0 125.0 Z"], ["M 270 270 L 255.5 255.5 A 20.5 20.5 0 0 1 270.0 249.5 Z", "M 270 270 L 241.0 241.0 A 41.0 41.0 0 0 1 270.0 229.0 Z", "M 270 270 L 226.5 226.5 A 61.5 61.5 0 0 1 270.0 208.5 Z", "M 270 270 L 212.0 212.0 A 82.0 82.0 0 0 1 270.0 188.0 Z", "M 270 270 L 197.5 197.5 A 102.5 102.5 0 0 1 270.0 167.5 Z", "M 270 270 L 183.0 183.0 A 123.0 123.0 0 0 1 270.0 147.0 Z", "M 270 270 L 168.5 168.5 A 143.5 143.5 0 0 1 270.0 126.5 Z", "M 270 270 L 154.0 154.0 A 164.0 164.0 0 0 1 270.0 106.0 Z", "M 270 270 L 139.5 139.5 A 184.5 184.5 0 0 1 270.0 85.5 Z", "M 270 270 L 125.0 125.0 A 205.0 205.0 0 0 1 270.0 65.0 Z"]]
+};
+var COLORS = {"wheel1": ["#9ec9a2", "#8fb8de", "#b8a7d9", "#e8a58c", "#d9c26a"], "wheel2": ["#9ec9a2", "#e8a58c", "#8fb8de", "#d9c26a", "#7fc7c2", "#b8a7d9", "#e0b0b8", "#a8c98f"]};
+function upd(svgId, idx, val){
+  var svg = document.getElementById(svgId);
+  if(!svg) return;
+  var paths = svg.querySelectorAll('path.fill');
+  for (var i=0;i<paths.length;i++){
+    if (parseInt(paths[i].getAttribute('data-idx'),10)===idx){
+      paths[i].setAttribute('d', D[svgId][idx][val-1]);
+    }
+  }
+}
+function bindSliders(){
+  var rs = document.querySelectorAll('input[type=range]');
+  for (var i=0;i<rs.length;i++){
+    (function(r){
+      r.addEventListener('input', function(){
+        var v = parseInt(r.value,10);
+        var span = r.parentNode.querySelector('.val');
+        if (span) span.textContent = v;
+        upd(r.getAttribute('data-wheel'), parseInt(r.getAttribute('data-idx'),10), v);
+      });
+      upd(r.getAttribute('data-wheel'), parseInt(r.getAttribute('data-idx'),10), parseInt(r.value,10));
+    })(rs[i]);
+  }
+}
+function val(id){ var e=document.getElementById(id); return e? e.value.trim() : ''; }
+function buildReport(){
+  var lines = [];
+  lines.push('КОЛЕСО МИРА — ОТЧЁТ УЧАСТНИКА');
+  lines.push('Марафон «Осознанность»');
+  lines.push('Имя: ' + (val('fname')||'—'));
+  lines.push('Месяц: ' + (val('fmonth')||'—'));
+  lines.push('');
+  lines.push('МОЙ ВНУТРЕННИЙ МИР (1-10)');
+  var inn = ['Моё тело','Мой ум','Мой дух','Мои эмоции','Мои проявления'];
+  var rs = document.querySelectorAll('input[data-wheel=wheel1]');
+  for (var i=0;i<rs.length;i++) lines.push(inn[i] + ': ' + rs[i].value);
+  lines.push('');
+  lines.push('МОЙ ВНЕШНИЙ МИР (1-10)');
+  var out = ['Здоровье','Отношения','Окружение','Финансы','Отдых','Обучение','Призвание','Духовность'];
+  var rs2 = document.querySelectorAll('input[data-wheel=wheel2]');
+  for (var j=0;j<rs2.length;j++) lines.push(out[j] + ': ' + rs2[j].value);
+  lines.push('');
+  lines.push('ПЯТЬ НАПРАВЛЕНИЙ АНАЛИЗА');
+  var tas = document.querySelectorAll('textarea[data-group=analyze]');
+  var labels = ['Моё тело','Мой ум','Мой дух','Мои эмоции','Мои проявления'];
+  for (var k=0;k<tas.length;k++){ lines.push(labels[k] + ': ' + (tas[k].value.trim()||'—')); }
+  lines.push('');
+  lines.push('ФИНАЛЬНЫЕ СТРОКИ МЕСЯЦА');
+  var fin = ['За что я себя хвалю','Что можно было иначе','Осознание месяца'];
+  var tas2 = document.querySelectorAll('textarea[data-group=final]');
+  for (var m=0;m<tas2.length;m++){ lines.push(fin[m] + ': ' + (tas2[m].value.trim()||'—')); }
+  return lines.join('\n');
+}
+function showReport(){
+  try {
+    document.getElementById('out').textContent = buildReport();
+    document.getElementById('outwrap').style.display = 'block';
+  } catch(e) {
+    alert('Не получилось собрать отчёт: ' + e.message);
+  }
+}
+function copyReport(){
+  try {
+    var t = document.getElementById('out').textContent || buildReport();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(function(){ alert('Отчёт скопирован — вставьте в сообщение.'); },
+        function(){ fallbackCopy(t); });
+    } else { fallbackCopy(t); }
+  } catch(e) { fallbackCopy(buildReport()); }
+}
+function fallbackCopy(t){
+  var ta = document.createElement('textarea');
+  ta.value = t; document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); alert('Отчёт скопирован — вставьте в сообщение.'); }
+  catch(e) { alert('Скопируйте текст отчёта вручную (он показан ниже кнопок).'); }
+  document.body.removeChild(ta);
+}
+window.addEventListener('DOMContentLoaded', function(){
+  bindSliders();
+  var b1 = document.getElementById('btnReport'); if (b1) b1.addEventListener('click', showReport);
+  var b2 = document.getElementById('btnCopy'); if (b2) b2.addEventListener('click', copyReport);
+});
+})();
+</script>
+</body>
+</html>
